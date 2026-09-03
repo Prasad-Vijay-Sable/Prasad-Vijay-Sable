@@ -10,13 +10,14 @@
 
 ---
 
-## 👨‍💻 About Me
+## 🚀 About Me
 
-I am a **Computer Engineering student** with a strong interest in **software development, web technologies, programming, and database management**.
+I love turning ideas into **practical, real-world applications**. Here's what I've built so far:
 
-I enjoy transforming ideas into practical applications and strengthening my technical expertise through **hands-on projects, problem-solving, and continuous learning**.
+- 🧑‍💼 **[Employee Management System](https://github.com/Prasad-Vijay-Sable/01_Employee_management_system.)** — Built in **Python**, handles employee records and CRUD operations end-to-end.
+- 👟 **[Shoe Store Website](https://github.com/Prasad-Vijay-Sable/02-Shoe-Store-Website)** — An e-commerce style site built with **HTML, CSS & JavaScript**, featuring a clean, responsive UI.
 
-> **Learn • Build • Solve • Improve**
+> 💡 Every project is a step toward becoming a better developer — one bug fixed, one feature shipped at a time.
 
 ---
 
@@ -49,6 +50,18 @@ I enjoy transforming ideas into practical applications and strengthening my tech
 - GitHub
 - VS Code
 - IntelliJ IDEA
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Prasad-Vijay-Sable&show_icons=true&theme=default" alt="GitHub Stats" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Prasad-Vijay-Sable" alt="GitHub Streak" />
+</p>
 
 ---
 
@@ -92,17 +105,6 @@ The application connects the frontend with a Flask backend and MySQL database to
 
 ---
 
-## 🎯 Areas of Interest
-
-- 💻 **Software Development**
-- 🌐 **Web Development**
-- 🗄️ **Database Management**
-- 🧩 **Object-Oriented Programming**
-- 🧠 **Data Structures & Algorithms**
-- 🚀 **Application Development**
-
----
-
 ## 🌱 Currently Learning
 
 I am continuously expanding my knowledge in:
@@ -131,18 +133,13 @@ I aspire to contribute to **meaningful software solutions**, collaborate effecti
 
 ---
 
-## 📂 Explore My Work
-
-Feel free to explore my repositories to discover my **projects, experiments, and development journey**.
-
-⭐ Your feedback and suggestions are always welcome.
-
----
-
 ## 🤝 Let's Connect & Build
 
-I am always interested in **learning, collaborating, and building meaningful projects**.
+Feel free to explore my repositories to discover my **projects, experiments, and development journey**. I am always interested in **learning, collaborating, and building meaningful projects**.
 
-### ⭐ Thanks for visiting my profile!
+   📧 [prasadsable425@gmail.com](mailto:prasadsable425@gmail.com)
+🔗 LinkedIn: [coming soon]
+
+⭐ Your feedback and suggestions are always welcome!
 
 **Keep Learning • Keep Building • Keep Improving 🚀**
