@@ -49,7 +49,6 @@ I enjoy transforming ideas into practical applications and strengthening my tech
 - GitHub
 - VS Code
 - IntelliJ IDEA
-- MySQL
 
 ---
 
