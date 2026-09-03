@@ -21,12 +21,20 @@ I enjoy transforming ideas into practical applications and strengthening my tech
 ## 🛠️ Technical Skills
 
 ### 💻 Programming Languages
-
-Python 🐍 Java ☕ C++ ⚡ SQL 🗄️
-
+- Java...☕
+- Python...🐍
+- C++...⚡
+- JavaScript...🟨
+SQL 🗄️
 ### 🌐 Web Technologies
 
-HTML 🌐 CSS 🎨 JavaScript 🟨
+- HTML
+- CSS
+- JavaScript
+- Flask- HTML
+- CSS
+- JavaScript
+- Flask
 
 ### 🔧 Tools & Technologies
 
