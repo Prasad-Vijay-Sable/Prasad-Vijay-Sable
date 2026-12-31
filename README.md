@@ -27,14 +27,11 @@ I love turning ideas into **practical, real-world applications**. Here's what I'
 - Java ☕
 - Python 🐍
 - C++ ⚡
-- JavaScript 🟨
 - SQL 🗄️
 
 ### 🌐 Web Technologies
 - HTML
 - CSS
-- JavaScript
-- Flask
 
 ### 🗄️ Database
 - MySQL
